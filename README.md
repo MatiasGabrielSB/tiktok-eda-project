@@ -18,3 +18,4 @@ Exploratory Data Analysis (EDA) developed as part of the **Google Advanced Data 
 ## Files in this Repository
 - `Tiktok_Project_Lab.py` — Full Python script covering data inspection, aggregation, feature engineering, and visualization.
 - `vistas_claim_vs_opinion.png` — Bar chart comparing average views between claims and opinions.
+- `TikTok_Executive_Summary.pdf` — Stakeholder-ready summary covering the PACE framework, key findings, and next steps.
